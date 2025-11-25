@@ -2,10 +2,10 @@
 __pycache__/
 *.pyc
 *.pyo
-.git/
-data/
-logs/
-chrome-extension/
-src/
+*.log
+data/raw/
+data/processed/
+logs/*.png
 .vscode/
-*.png
+.DS_Store
+Youtube-sentiment-classifier-api/

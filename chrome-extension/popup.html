@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>YouTube Sentiment Analyzer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎭 Sentiment Analyzer</h1>
+
+      <div class="controls">
+        <button id="analyzeBtn" class="btn-primary">
+          📊 Analyser les commentaires
+        </button>
+        <button id="toggleTheme" class="btn-secondary">🌙</button>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Analyse en cours...</p>
+      </div>
+
+      <div id="results" class="hidden">
+        <div class="stats-container">
+          <h2>Statistiques</h2>
+          <div class="stats-grid">
+            <div class="stat-card positive">
+              <span class="stat-icon">😊</span>
+              <span class="stat-label">Positifs</span>
+              <span class="stat-value" id="positiveCount">0</span>
+              <span class="stat-percent" id="positivePercent">0%</span>
+            </div>
+            <div class="stat-card neutral">
+              <span class="stat-icon">😐</span>
+              <span class="stat-label">Neutres</span>
+              <span class="stat-value" id="neutralCount">0</span>
+              <span class="stat-percent" id="neutralPercent">0%</span>
+            </div>
+            <div class="stat-card negative">
+              <span class="stat-icon">😞</span>
+              <span class="stat-label">Négatifs</span>
+              <span class="stat-value" id="negativeCount">0</span>
+              <span class="stat-percent" id="negativePercent">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn" data-filter="1">Positifs</button>
+          <button class="filter-btn" data-filter="0">Neutres</button>
+          <button class="filter-btn" data-filter="-1">Négatifs</button>
+        </div>
+
+        <div id="commentsList" class="comments-list"></div>
+
+        <div class="actions">
+          <button id="copyBtn" class="btn-secondary">
+            📋 Copier les résultats
+          </button>
+        </div>
+      </div>
+
+      <div id="error" class="error hidden"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
