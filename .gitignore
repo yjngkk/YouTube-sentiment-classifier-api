@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+data/
+logs/
+chrome-extension/
+src/
+.vscode/
+*.png
